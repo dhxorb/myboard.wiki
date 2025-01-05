@@ -18,3 +18,6 @@ https://velog.io/@zueon/%EA%B2%8C%EC%8B%9C%ED%8C%90-%EB%A7%8C%EB%93%A4%EA%B8%B0-
 
 페이지 이동
 https://goddaehee.tistory.com/305
+
+게시판 ui
+https://velog.io/@hsjsstn/HTML-%EA%B2%8C%EC%8B%9C%ED%8C%90-%EA%B8%80%EC%93%B0%EA%B8%B0-%EA%B5%AC%ED%98%84
