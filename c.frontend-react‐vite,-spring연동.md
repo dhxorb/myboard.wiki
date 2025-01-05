@@ -15,3 +15,6 @@ https://velog.io/@rlatjdgh9612/React-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%8E%98%EC%9D
 
 게시판 구조
 https://velog.io/@zueon/%EA%B2%8C%EC%8B%9C%ED%8C%90-%EB%A7%8C%EB%93%A4%EA%B8%B0-%ED%94%84%EB%A1%A0%ED%8A%B8
+
+페이지 이동
+https://goddaehee.tistory.com/305
