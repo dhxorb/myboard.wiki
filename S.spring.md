@@ -7,3 +7,7 @@ react hook form react 서버 값 주고받기
 https://velog.io/@dabin-lee/React-Hook-Form-%EC%9C%A0%ED%9A%A8%EC%84%B1-%EC%B2%B4%ED%81%AC
 
 https://mjn5027.tistory.com/40
+
+react로 배열 받기 list return 할때 문제가 생겼었음
+
+https://velog.io/@deli-ght/10.-%EB%A6%AC%EC%95%A1%ED%8A%B8%EB%A1%9C-%EB%B0%B0%EC%97%B4-%EB%8B%A4%EB%A3%A8%EA%B8%B0
